@@ -1,0 +1,50 @@
+{
+  "name": "openhermes",
+  "version": "0.1.0",
+  "description": "Unified AI Gateway & Agent Platform — merging the best of OpenClaw and Hermes",
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "build": "tsdown",
+    "dev": "tsx watch src/index.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@hono/node-server": "^1.19.14",
+    "chalk": "^5.4.0",
+    "commander": "^13.1.0",
+    "hono": "^4.7.0",
+    "json5": "^2.2.3",
+    "playwright-core": "^1.59.1",
+    "sql.js": "^1.12.0",
+    "ws": "^8.18.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "@types/ws": "^8.18.0",
+    "tsdown": "^0.12.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.8.0",
+    "vitest": "^3.1.0"
+  },
+  "files": [
+    "dist"
+  ],
+  "bin": {
+    "openhermes": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  }
+}

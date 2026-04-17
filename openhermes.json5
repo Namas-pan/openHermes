@@ -1,0 +1,43 @@
+{
+  gateway: {
+    port: 8787,
+    host: "0.0.0.0",
+    serviceToken: "${OPENHERMES_SERVICE_TOKEN}"
+  },
+  models: {
+    providers: {
+      deepseek: {
+        apiKey: "${DEEPSEEK_API_KEY}",
+        api: "openai",
+        models: [
+          {
+            id: "deepseek-chat",
+            name: "DeepSeek Chat"
+          },
+          {
+            id: "deepseek-reasoner",
+            name: "DeepSeek Reasoner"
+          }
+        ],
+        baseUrl: "${DEEPSEEK_BASE_URL}"
+      }
+    }
+  },
+  agent: {
+    model: "deepseek/deepseek-chat",
+    systemPrompt: "You are a helpful AI assistant.",
+    maxTurns: 50,
+    maxTokens: 4096,
+    temperature: 0.7,
+    retry: {
+      maxRetries: 2,
+      backoffMs: 500,
+      backoffMaxMs: 10000,
+      jitter: true
+    }
+  },
+  session: {},
+  logLevel: "info",
+  extensionsDir: "./extensions",
+  skillsDir: "./skills"
+}

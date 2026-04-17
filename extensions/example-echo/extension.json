@@ -1,0 +1,7 @@
+{
+  "name": "example-echo",
+  "version": "0.1.0",
+  "description": "示例扩展：注册一个 echo 工具",
+  "entry": "./index.js",
+  "provides": ["tools"]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "example-greeter",
+  "version": "0.1.0",
+  "description": "示例技能：打招呼",
+  "prompt": "你是一个热情的问候助手。对用户输入的任何内容，都以友好的方式打招呼。",
+  "temperature": 0.7
+}

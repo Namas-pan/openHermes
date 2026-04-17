@@ -1,0 +1,22 @@
+{
+  "gateway": {
+    "port": 8787,
+    "host": "127.0.0.1"
+  },
+  "models": {
+    "default": "openai/gpt-4o",
+    "providers": {
+      "openai": {
+        "apiKey": "${OPENAI_API_KEY}",
+        "api": "openai",
+        "models": [
+          { "id": "gpt-4o", "name": "GPT-4o" },
+          { "id": "gpt-4o-mini", "name": "GPT-4o Mini" }
+        ]
+      }
+    }
+  },
+  "agent": {
+    "maxTurns": 10
+  }
+}
